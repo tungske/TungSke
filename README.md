@@ -1,5 +1,3 @@
-# Tung Trinh | AI-Driven Full-Stack Engineer
-
 <!-- markdownlint-disable MD033 -->
 
 <!-- Header -->
